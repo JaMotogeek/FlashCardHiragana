@@ -106,11 +106,11 @@ export default function WritingPad({
     }
 
   return (
-    <section aria-label="Handwriting practice">
+    <section className="writing-pad" aria-label="Handwriting practice">
       <svg
         viewBox="0 0 100 100"
         aria-label="Drawing area"
-        className="block aspect-square w-full max-w-72 touch-none bg-white text-black outline outline-gray-400"
+        className="writing-pad__surface"
         onPointerDown={start}
         onPointerMove={move}
         onPointerUp={end}
@@ -166,12 +166,12 @@ export default function WritingPad({
         ))}
       </svg>
 
-        <div className="mt-3 flex flex-wrap gap-2">
+        <div className="writing-pad__controls">
         <button
             type="button"
             onClick={check}
             disabled={strokes.length === 0 || draft.length > 0}
-            className="rounded border border-current px-3 py-2 disabled:opacity-40"
+            className="practice-button"
         >
             Check
         </button>
@@ -180,7 +180,7 @@ export default function WritingPad({
             type="button"
             onClick={undo}
             disabled={strokes.length === 0 || draft.length > 0}
-            className="rounded border border-current px-3 py-2 disabled:opacity-40"
+            className="practice-button"
         >
             Undo
         </button>
@@ -189,7 +189,7 @@ export default function WritingPad({
             type="button"
             onClick={clear}
             disabled={strokes.length === 0 || draft.length > 0}
-            className="rounded border border-current px-3 py-2 disabled:opacity-40"
+            className="practice-button"
         >
             Clear
         </button>
