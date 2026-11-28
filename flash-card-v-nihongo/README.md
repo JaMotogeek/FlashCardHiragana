@@ -1,38 +1,66 @@
-# Created and coded by Jennifer Kersch of Ja Motogeek
+# Flash Card V Nihongo
 
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+A Japanese language learning application built with **Next.js, TypeScript, React, and Tailwind CSS**.
 
-## Getting Started
+The project is currently focused on an interactive flashcard system for learning Japanese hiragana and their corresponding romaji. Cards can be flipped between Japanese characters and their romanized pronunciation and are presented using a randomized deck system.
 
-First, run the development server:
+Future development may include additional Japanese character sets, vocabulary, handwriting practice, pronunciation practice, scoring, and other interactive language-learning features.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Current Features
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- Hiragana-to-romaji flashcards
+- Interactive card flipping
+- Randomized flashcard deck
+- Cards are removed from the active deck after use to prevent immediate repetition
+- Automatic deck reshuffling
+- Responsive web-based interface
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Planned Features
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Future versions may explore:
 
-## Learn More
+- Full hiragana and katakana sets
+- Japanese vocabulary
+- Kanji
+- Drawing and handwriting practice
+- Character-writing accuracy scoring
+- Japanese pronunciation audio
+- User pronunciation practice
+- Progress tracking
+- Points and scoring
+- Student leaderboards
 
-To learn more about Next.js, take a look at the following resources:
+## Technology
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+This project currently uses:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
 
-## Deploy on Vercel
+## Author
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+**Jennifer Kersch**
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Original project concept, design, and development by Jennifer Kersch.
+
+## Open Source & Attribution
+
+This project is intended to be open source and available for learning, modification, experimentation, and use in other projects, including projects that may later be monetized or used commercially.
+
+You are welcome to use, modify, distribute, and build upon this project provided that appropriate attribution to the original author is maintained.
+
+When using this project or substantial portions of its source code, please:
+
+- Credit **Jennifer Kersch** as the original author.
+- Include a reference or link back to the original project/repository.
+- Preserve applicable copyright and license notices.
+
+Commercial and monetized use is permitted provided these attribution requirements are followed.
+
+## License
+
+A formal open-source license will be included with this project to define its permissions and attribution requirements.
+
+Copyright © 2026 Jennifer Kersch
